@@ -14,7 +14,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 
+          java-version: '17'
 
       - name: Decode Keystore
         env:
