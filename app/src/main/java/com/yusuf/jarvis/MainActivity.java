@@ -1,6 +1,5 @@
-package com.yusuf.jarvis;
+package com.Yusuf.Jarvis;
 
-import android.Manifest;
 import android.annotation.SuppressLint;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
@@ -29,11 +28,11 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        if (ContextCompat.checkSelfPermission(this, Manifest.permission.RECORD_AUDIO)
+        if (ContextCompat.checkSelfPermission(this, android.Manifest.permission.RECORD_AUDIO)
                 != PackageManager.PERMISSION_GRANTED) {
             ActivityCompat.requestPermissions(
                     this,
-                    new String[]{Manifest.permission.RECORD_AUDIO},
+                    new String[]{android.Manifest.permission.RECORD_AUDIO},
                     101
             );
         }
@@ -62,7 +61,7 @@ public class MainActivity extends AppCompatActivity {
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public void onReceivedError(WebView view, int errorCode, String description, String failingUrl) {
-                String html = "<html><body style='background:#111;color:#eee;font-family:sans-serif;padding:24px;'>"
+                String html = "<html><body style='background:#111;color:#eee'>"
                         + "<h3>Jarvis Hazır</h3>"
                         + "<p>Yerel sunucuya (" + failingUrl + ") bağlanılamadı.</p>"
                         + "<p>Hata: " + description + "</p>"
