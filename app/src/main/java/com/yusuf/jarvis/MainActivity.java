@@ -1,6 +1,7 @@
-package com.Yusuf.Jarvis;
+package com.yusuf.jarvis;
 
 import android.annotation.SuppressLint;
+import android.app.Activity;
 import android.os.Bundle;
 import android.util.Log;
 import android.webkit.WebSettings;
@@ -8,9 +9,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.TextView;
 
-import androidx.appcompat.app.AppCompatActivity;
-
-public class MainActivity extends AppCompatActivity {
+public class MainActivity extends Activity {
 
     @SuppressLint("SetJavaScriptEnabled")
     @Override
